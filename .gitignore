@@ -1,0 +1,6 @@
+build/
+out/
+.private/
+libs/*.jar
+*.apk
+*.idsig
